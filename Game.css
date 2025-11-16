@@ -1,0 +1,443 @@
+body {
+    margin: 0;
+    color: black;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    transition: 200ms;
+}
+
+#DropperPipe {
+    position: relative;
+    top: 6rem;
+    width: 15rem;
+    height: 2rem;
+    background-color: rgb(114, 114, 114);
+    border: 2px rgba(0, 0, 0, 0.782) solid;
+}
+
+#ClickToDrop {
+    position: relative;
+    left: 12.1rem;
+    top: 0.1rem;
+    width: 2rem;
+    height: 1.8rem;
+    border-radius: 5px;
+    transition: 150ms;
+    cursor: pointer;
+    font-size: 1.5rem;
+    font-weight: bold;
+
+}
+
+#ClickToDrop:hover {
+    transform: scale(1.1);
+}
+
+#DPCUpgradeButton{
+        position: relative;
+    left: 7.4rem;
+    top: 0.1rem;
+    width: 2rem;
+    height: 1.8rem;
+    border-radius: 5px;
+    transition: 150ms;
+    cursor: pointer;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#DPCUpgradeButton:hover {
+    transform: scale(1.1);
+}
+#Dropper {
+    position: absolute;
+    width: 4rem;
+    height: 1rem;
+    background-color: rgb(114, 114, 114);
+    top: 2rem;
+    left: 11.1rem;
+}
+
+#DropperSecond {
+    position: absolute;
+    width: 3rem;
+    height: 0.5rem;
+    background-color: rgb(114, 114, 114);
+    top: 1rem;
+    left: 0.5rem;    
+}
+
+#DropperThird {
+    position: absolute;
+    width: 2rem;
+    height: 0.5rem;
+    background-color: rgb(114, 114, 114);
+    top: 0.5rem;
+    left: 0.5rem;  
+}
+
+#selltruck {
+    position: absolute;
+    width: 13rem;
+    top: 10rem;
+    left: 5rem;
+    z-index: -2;
+}
+
+#BlockDrop {
+    position: absolute;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: rgb(96, 112, 88);
+    border-radius: 5px;
+    border: 1px rgba(0, 0, 0, 0.621) solid;
+    top: 8.5rem;
+    left: 12.4rem;
+    z-index: -3;
+}
+
+#TruckTexts {
+    position: absolute;
+    width: 4rem;
+    height: 2rem;
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: bold;
+    top: 13.2rem;
+    left: 11.7rem;
+    color: black;
+    line-height: -50px;
+}
+
+#LoadedText {
+    position: absolute;
+    top: 0;
+    left: 0rem;
+}
+
+#MaximumText {
+    position: absolute;
+    top: 0;
+    left: 1.8rem;
+}
+
+#container-CST {
+    position: absolute;
+    width: 10rem;
+    height: 3rem;
+background: #005c0f;
+background: linear-gradient(90deg, rgba(0, 92, 15, 1) 0%, rgb(0, 184, 43) 100%);
+    top: 1rem;
+    color: white;
+    box-shadow: 5px 5px 5px black;
+    left: 1rem;
+    border-radius: 15px;
+    border: 2px solid rgba(0, 0, 0, 0.704);
+    font-size: 2.5rem;
+}
+
+#CashShowText {
+    position: absolute;
+    top: -3.3rem;
+    left: 0.5rem;
+}
+
+#DPCUpgradeContainer {
+    position: absolute;
+    width: 15rem;
+    height: 20rem;
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.704);
+    border-radius: 15px;
+    left: 1rem;
+    bottom: 4rem;
+    box-shadow: 5px 5px 5px black;
+    transition: 200ms;
+}
+
+#DPCUpgradeContainer:hover {
+    transform: scale(1.05);
+}
+#DPCTextUpgrade {
+    position: relative;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+    top: -1rem;
+    text-decoration: none;
+}
+
+#DPCTextHolder {
+    position: relative;
+    width: 4.5rem;
+    font-size: 1.1rem;
+    left: 0.5rem;
+    top: -1.8rem;
+}
+
+#DPCArrowHolder {
+    position: relative;
+    font-size: 2rem;
+    font-weight: bold;
+    top: -7rem;
+    left: 5rem;
+}
+
+#DPCCurrentlevel {
+    position: relative;
+    font-size: 2rem;
+    font-weight: bold;
+    top: -12rem;
+    left: 7rem;
+}
+
+#DPCNextLevel {
+    position: relative;
+    font-size: 2.5rem;
+    font-weight: bold;
+    top: -18rem;
+    left: 8rem;
+    color: green;
+}
+
+#DPCPriceCostHolder {
+        position: relative;
+    font-size: 1.5rem;
+    font-weight: bold;
+    top: -21.8rem;
+    left: 0.41225rem;
+}
+
+#DPCPriceText {
+        position: relative;
+    font-size: 1.5rem;
+    font-weight: bold;
+    top: -25.5rem;
+    left: 4.5rem;
+}
+
+#UpgradeDPCbutton {
+    position: absolute;
+    font-size: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+    font-weight: bold;
+    text-align: center;
+    top: 4rem;
+    left: 11.25rem;
+    cursor: pointer;
+    transition: 200ms;
+    background-color: #00CF00;
+    border-radius: 15px;
+}
+
+#UpgradeDPCbutton:hover {
+    transform: scale(1.1);
+background: #00CF00;
+background: linear-gradient(0deg, rgba(4, 94, 11, 1) 0%, rgba(0, 207, 0, 1) 100%);
+}
+
+#TruckUpgradeContainer {
+    position: absolute;
+    width: 15rem;
+    height: 12rem;
+    background-color: none;
+    top: 8rem;
+}
+
+#TruckTextUpgrade {
+    position: relative;
+    top: -1.5rem;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+#TruckTextHolder {
+    position: absolute;
+    width: 5px;
+    top: 1.1rem;
+    left: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#TruckPriceCostHolder {
+    position: absolute;
+    top: 3.1rem;
+    left: 0.5rem;
+    font-size: 1.5rem;
+}
+
+#TruckArrowHolder {
+    position: absolute;
+    font-size: 2rem;
+    top: 0;
+    left: 5.5rem;
+}
+
+#TruckPriceText {
+    position: absolute;
+    top: 3.35rem;
+    left: 4.5rem;
+    font-size: 1.4rem;
+}
+
+#TruckCurrentlevel {
+    position: absolute;
+    top: 0rem;
+    font-size: 2rem;
+    left: 7rem;
+}
+
+#TruckNextLevel {
+    position: absolute;
+    font-size: 2.3rem;
+    color: green;
+    top: -0.5rem;
+    left: 9rem;
+}
+
+#UpgradeTruckbutton {
+    position: absolute;
+    font-size: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+    font-weight: bold;
+    text-align: center;
+    top: 3.6rem;
+    left: 11.6rem;
+    cursor: pointer;
+    transition: 200ms;
+    background-color: #00CF00;
+    border-radius: 15px;
+}
+
+#UpgradeTruckbutton:hover {
+    transform: scale(1.1);
+background: #00CF00;
+background: linear-gradient(0deg, rgba(4, 94, 11, 1) 0%, rgba(0, 207, 0, 1) 100%);
+}
+
+#BuildingOne {
+    position: absolute;
+    width: 6rem;
+    height: 6rem;
+    border: 3px black dotted;
+    bottom: 4rem;
+    right: 54rem;
+    transition: 200ms;
+}
+
+
+#BuildingOne:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#BuyTextOne {
+    position: relative;
+    top: -1rem;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+
+
+#BuildingTwo {
+    position: absolute;
+    width: 6rem;
+    height: 6rem;
+    border: 3px black dotted;
+    bottom: 4rem;
+    right: 46rem;
+    transition: 200ms;
+}
+
+
+#BuildingTwo:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#BuyTextTwo {
+    position: relative;
+    top: -1rem;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#Building3 {
+    position: absolute;
+    width: 6rem;
+    height: 6rem;
+    border: 3px black dotted;
+    bottom: 4rem;
+    right: 38rem;
+    transition: 200ms;
+}
+
+
+#Building3:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#BuyText3 {
+    position: relative;
+    top: -1rem;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+
+
+#Building4 {
+    position: absolute;
+    width: 6rem;
+    height: 6rem;
+    border: 3px black dotted;
+    bottom: 4rem;
+    right: 30rem;
+    transition: 200ms;
+}
+
+
+#Building4:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#BuyText4 {
+    position: relative;
+    top: -1rem;
+    font-size: 1.5rem;
+    text-align: center;
+ }
+
+#Building5 {
+    position: absolute;
+    width: 6rem;
+    height: 6rem;
+    border: 3px black dotted;
+    bottom: 4rem;
+    right: 22rem;
+    transition: 200ms;
+}
+
+
+#Building5:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#BuyText5 {
+    position: relative;
+    top: -1rem;
+    font-size: 1.5rem;
+    text-align: center;
+ }

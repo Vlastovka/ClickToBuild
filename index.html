@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click To Build</title>
+    <link rel="stylesheet" href="Game.css">
+</head>
+<body>
+    <div id="container-CST">
+        <h4 id="CashShowText">0$</h4>
+    </div>
+    <div id="DropperPipe">
+        <div id="Dropper">
+            <div id="DropperSecond">
+                <div id="DropperThird"></div>
+            </div>
+        </div>
+        <button id="ClickToDrop" onclick="cashAdd()">$</button>
+        <button id="DPCUpgradeButton" onclick="DPCupgradeMenuOpen()">⇑</button>
+    </div>
+    <div id="BlockDrop"></div>
+    <img src="assets/selltruck.png" alt="" id="selltruck">
+    <div id="TruckTexts"><h6 id="LoadedText">0<h6 id="MaximumText">/10</h6></h6></div>
+    <div id="DPCUpgradeContainer">
+        <h4 id="DPCTextUpgrade">DROPPER UPGRADE</h4>
+        <h4 id="DPCTextHolder">Drops per click</h4>
+        <h4 id="DPCArrowHolder">⇒</h4>
+        <h4 id="DPCCurrentlevel">1</h4>
+        <h4 id="DPCNextLevel">+1</h4>
+        <h4 id="DPCPriceCostHolder">Price:<h4 id="DPCPriceText">250$</h4></h4>
+        <button id="UpgradeDPCbutton" onclick="UpgradeDPC()">✅</button>
+        <div id="TruckUpgradeContainer">
+            <h4 id="TruckTextUpgrade">TRUCK UPGRADE</h4>
+            <h4 id></h4>
+            <h4 id="TruckTextHolder">Truck Capacity</h4>
+            <h4 id="TruckPriceCostHolder">Price:</h4><h4 id="TruckPriceText">500$</h4>
+            <h4 id="TruckArrowHolder">⇒</h4>
+            <h4 id="TruckCurrentlevel">1</h4>
+            <h4 id="TruckNextLevel">+1</h4>
+            <button id="UpgradeTruckbutton" onclick="upgradeTruck()">✅</button>
+        </div>
+    </div>
+    <div id="BuildingOne" onclick="BuyOrUpgradeBuilding()">
+        <h5 id="BuyTextOne">Buy for 10$</h5>
+    </div>
+    <div id="BuildingTwo" onclick="BuyOrUpgradeBuildingTwo()">
+        <h5 id="BuyTextTwo">Buy for 100$</h5>
+    </div>
+    <div id="Building3" onclick="BuyOrUpgradeBuilding3()">
+        <h5 id="BuyText3">Buy for 500$</h5>
+    </div>
+    <div id="Building4" onclick="BuyOrUpgradeBuilding4()">
+        <h5 id="BuyText4">Buy for 1000$</h5>
+    </div>
+    <div id="Building5" onclick="BuyOrUpgradeBuilding5()">
+        <h5 id="BuyText5">Buy for 2000$</h5>
+    </div>
+    <script src="Game.js"></script>
+</body>
+</html>
